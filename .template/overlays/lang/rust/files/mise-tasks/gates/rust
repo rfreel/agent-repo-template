@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+#MISE description="Rust: cargo audit (RustSec advisories)"
+set -euo pipefail
+export PATH="$HOME/.cargo/bin:$PATH"
+[ -f Cargo.lock ] || cargo generate-lockfile
+cargo audit

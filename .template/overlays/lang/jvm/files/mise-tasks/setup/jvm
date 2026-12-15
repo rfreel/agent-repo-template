@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-#MISE description="JVM: generate the Gradle wrapper once, warm the build"
+#MISE description="JVM: generate the Gradle wrapper once, warm the build, write gradle.lockfile"
 set -euo pipefail
 [ -x ./gradlew ] || gradle wrapper --gradle-version 9.9.4
 ./gradlew --quiet help
+./gradlew --quiet dependencies --write-locks >/dev/null   # creates gradle.lockfile (commit it)

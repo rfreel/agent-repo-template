@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+#MISE description="TypeScript: pnpm audit (high and above)"
+set -euo pipefail
+pnpm audit --audit-level=high

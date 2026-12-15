@@ -1,1 +1,2 @@
 # Rust comes from rustup via rust-toolchain.toml (installed user-local by setup:rust)
+"aqua:rustsec/rustsec/cargo-audit" = "0.23.0"

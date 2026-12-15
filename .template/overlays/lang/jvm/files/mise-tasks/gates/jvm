@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+#MISE description="JVM: OSV scan of the locked Gradle dependencies"
+set -euo pipefail
+./gradlew --quiet dependencies --write-locks >/dev/null
+osv-scanner scan source --lockfile gradle.lockfile

@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+#MISE description="Go: govulncheck"
+set -euo pipefail
+govulncheck ./...

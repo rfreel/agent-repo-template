@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+#MISE description="Swift: strict-concurrency build (warnings are errors)"
+set -euo pipefail
+swift build -Xswiftc -strict-concurrency=complete -Xswiftc -warnings-as-errors

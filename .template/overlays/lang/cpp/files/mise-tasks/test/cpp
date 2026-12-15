@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-#MISE description="C++: ctest"
+#MISE description="C++: ctest (builds first via typecheck:cpp)"
+#MISE depends=["typecheck:cpp"]
 set -euo pipefail
-cmake --build --preset dev
 ctest --preset dev
