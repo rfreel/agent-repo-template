@@ -111,6 +111,7 @@ cat <<'EOF'
 init: done. .template/ and init.sh removed.
 Next:
   1. ./scripts/bootstrap.sh && mise run check
+  1b. Commit the lockfiles it creates (uv.lock, pnpm-lock.yaml, Cargo.lock, gradle.lockfile): CI installs with --locked / --frozen-lockfile
   2. Fill in every <FILL: ...> in AGENTS.md (mise run lint fails until the paths it names exist)
   3. Replace the README with your own, then commit
   4. Optional: ./scripts/protect-main.sh (require check + test on main; needs gh and an existing GitHub repo)

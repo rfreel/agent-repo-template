@@ -14,6 +14,8 @@ git add -A >/dev/null
 mise trust --quiet
 for tool in ${SELFTEST_TOOLS:-}; do mise use "$tool"; done
 mise install
+# First run outside CI mode so uv.lock / pnpm-lock.yaml get created, then the CI-style locked run.
+CI= mise run setup
 mise run setup
 mise run check
 mise run gates

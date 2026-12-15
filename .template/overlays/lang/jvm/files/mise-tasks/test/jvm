@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
-#MISE description="JVM: gradle test"
+#MISE description="JVM: gradle test (after typecheck:jvm, so two Gradle builds never share the project dir)"
+#MISE depends=["typecheck:jvm"]
 set -euo pipefail
 ./gradlew --quiet test
