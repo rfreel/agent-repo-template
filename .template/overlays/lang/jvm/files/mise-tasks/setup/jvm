@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+#MISE description="JVM: generate the Gradle wrapper once, warm the build"
+set -euo pipefail
+[ -x ./gradlew ] || gradle wrapper --gradle-version 9.9.4
+./gradlew --quiet help

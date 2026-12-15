@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+#MISE description="Swift: swift format in place"
+set -euo pipefail
+swift format --in-place --recursive Sources Tests Package.swift

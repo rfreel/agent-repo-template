@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+#MISE description="Fail if any tracked notebook has outputs"
+set -euo pipefail
+git ls-files '*.ipynb' | uv run python -c '
+import json, sys
+bad = []
+for path in sys.stdin.read().split():
+    nb = json.load(open(path, encoding="utf-8"))
+    for cell in nb.get("cells", []):
+        if cell.get("outputs") or cell.get("execution_count") is not None:
+            bad.append(path)
+            break
+if bad:
+    sys.exit("notebooks with outputs (clear them): " + ", ".join(bad))
+'

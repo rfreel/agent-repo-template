@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+#MISE description="TypeScript: pnpm install"
+set -euo pipefail
+if [ -n "${CI:-}" ]; then pnpm install --frozen-lockfile; else pnpm install; fi

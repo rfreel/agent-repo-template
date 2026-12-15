@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+#MISE description="Rust: rustfmt check + clippy -D warnings"
+set -euo pipefail
+export PATH="$HOME/.cargo/bin:$PATH"
+cargo fmt --all --check
+cargo clippy --all-targets --all-features -- -D warnings

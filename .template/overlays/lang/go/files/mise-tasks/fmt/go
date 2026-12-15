@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+#MISE description="Go: gofumpt + goimports"
+set -euo pipefail
+golangci-lint fmt

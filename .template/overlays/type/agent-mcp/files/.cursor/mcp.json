@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "example": { "command": "uv", "args": ["run", "example-mcp"] }
+  }
+}

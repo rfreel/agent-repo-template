@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+#MISE description="JVM: gradle test"
+set -euo pipefail
+./gradlew --quiet test

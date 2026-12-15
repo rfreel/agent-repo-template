@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+#MISE description="C++: build with -Werror"
+set -euo pipefail
+cmake --build --preset dev

@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+#MISE description="C++: clang-format -i"
+set -euo pipefail
+git ls-files '*.c' '*.cc' '*.cpp' '*.h' '*.hpp' | xargs -r clang-format -i

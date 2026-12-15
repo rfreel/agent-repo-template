@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+#MISE description="TypeScript: vitest"
+set -euo pipefail
+pnpm run test

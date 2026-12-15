@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+#MISE description="Rust: cargo test"
+set -euo pipefail
+export PATH="$HOME/.cargo/bin:$PATH"
+cargo test --all-features

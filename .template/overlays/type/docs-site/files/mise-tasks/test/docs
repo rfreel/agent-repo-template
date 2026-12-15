@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+#MISE description="Docs: build in strict mode"
+set -euo pipefail
+if [ -f mkdocs.yml ]; then uv run mkdocs build --strict
+elif [ -f package.json ]; then pnpm run build
+else echo "no docs build configured" >&2; exit 1; fi

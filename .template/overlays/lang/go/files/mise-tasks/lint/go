@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+#MISE description="Go: golangci-lint (includes format check)"
+set -euo pipefail
+golangci-lint run

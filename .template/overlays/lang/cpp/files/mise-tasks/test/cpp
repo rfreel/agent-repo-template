@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+#MISE description="C++: ctest"
+set -euo pipefail
+cmake --build --preset dev
+ctest --preset dev

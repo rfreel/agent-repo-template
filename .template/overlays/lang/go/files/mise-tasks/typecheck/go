@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+#MISE description="Go: go vet"
+set -euo pipefail
+go vet ./...

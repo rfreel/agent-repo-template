@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+#MISE description="JVM: compile main + test"
+set -euo pipefail
+./gradlew --quiet compileKotlin compileTestKotlin

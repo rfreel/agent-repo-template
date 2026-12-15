@@ -1,0 +1,4 @@
+# .codex/config.toml (project scope; Codex loads it for trusted projects only)
+[mcp_servers.example]
+command = "uv"
+args = ["run", "example-mcp"]

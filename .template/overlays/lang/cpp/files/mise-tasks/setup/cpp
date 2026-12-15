@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+#MISE description="C++: configure (needs a C++ compiler on PATH)"
+set -euo pipefail
+cmake --preset dev

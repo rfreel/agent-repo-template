@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+#MISE description="IaC: fmt check + tflint"
+set -euo pipefail
+tofu fmt -check -recursive
+tflint --recursive

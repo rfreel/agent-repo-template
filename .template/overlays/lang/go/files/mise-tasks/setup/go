@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+#MISE description="Go: download modules"
+set -euo pipefail
+go mod download

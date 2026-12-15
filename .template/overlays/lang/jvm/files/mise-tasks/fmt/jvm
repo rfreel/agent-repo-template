@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+#MISE description="JVM: ktlint --format"
+set -euo pipefail
+ktlint --format "src/**/*.kt" "*.kts"

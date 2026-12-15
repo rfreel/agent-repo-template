@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+#MISE description="Python: pytest"
+set -euo pipefail
+uv run pytest

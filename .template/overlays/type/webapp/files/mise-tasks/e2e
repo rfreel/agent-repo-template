@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+#MISE description="Web: Playwright end-to-end tests (not part of check)"
+set -euo pipefail
+pnpm exec playwright install --with-deps chromium
+pnpm exec playwright test

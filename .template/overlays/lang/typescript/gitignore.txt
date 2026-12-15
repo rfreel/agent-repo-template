@@ -1,0 +1,4 @@
+# node / typescript
+node_modules/
+dist/
+*.tsbuildinfo

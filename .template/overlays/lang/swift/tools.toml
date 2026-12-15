@@ -1,0 +1,2 @@
+# macOS: Swift comes with Xcode. Linux: uncomment to let mise install it.
+# swift = "6.4.3"

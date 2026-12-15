@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+#MISE description="Swift: resolve packages"
+set -euo pipefail
+swift package resolve

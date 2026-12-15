@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+#MISE description="C++: clang-format check + clang-tidy"
+set -euo pipefail
+git ls-files '*.c' '*.cc' '*.cpp' '*.h' '*.hpp' | xargs -r clang-format --dry-run --Werror
+git ls-files '*.c' '*.cc' '*.cpp' | xargs -r clang-tidy -p build/dev --quiet

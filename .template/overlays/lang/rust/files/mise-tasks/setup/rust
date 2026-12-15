@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+#MISE description="Rust: toolchain from rust-toolchain.toml + cargo fetch"
+set -euo pipefail
+export PATH="$HOME/.cargo/bin:$PATH"
+if ! command -v rustup >/dev/null 2>&1; then
+  curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --default-toolchain none --no-modify-path
+fi
+rustup toolchain install   # reads rust-toolchain.toml
+cargo fetch

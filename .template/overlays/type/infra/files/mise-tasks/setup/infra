@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+#MISE description="IaC: init providers without a backend"
+set -euo pipefail
+for d in $(git ls-files '*.tf' | xargs -r -n1 dirname | sort -u); do tofu -chdir="$d" init -backend=false -input=false >/dev/null; done
+tflint --init

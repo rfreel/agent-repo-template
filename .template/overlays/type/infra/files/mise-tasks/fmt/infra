@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+#MISE description="IaC: tofu fmt"
+set -euo pipefail
+tofu fmt -recursive

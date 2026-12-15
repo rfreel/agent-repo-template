@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+#MISE description="Swift: test"
+set -euo pipefail
+swift test

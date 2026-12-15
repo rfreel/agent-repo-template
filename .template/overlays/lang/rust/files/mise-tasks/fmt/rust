@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+#MISE description="Rust: rustfmt + clippy --fix"
+set -euo pipefail
+export PATH="$HOME/.cargo/bin:$PATH"
+cargo fmt --all
+cargo clippy --all-targets --all-features --fix --allow-dirty --allow-staged
